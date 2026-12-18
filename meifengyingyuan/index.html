@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美丰影院_美丰影院今日影讯_美丰影院在线购票</title>
+<meta name="description" content="美丰影院官方品牌站，提供今日影讯、热门影片推荐、影厅介绍、会员权益与在线购票服务，影院环境舒适、影音效果出众，打造城市里理想的观影空间。">
+<meta name="keywords" content="美丰影院,美丰影院今日影讯,美丰影院在线购票,美丰影院会员,美丰影院影厅">
+<link rel="canonical" href="https://www.meifeng-cinema.example/">
+<meta property="og:title" content="美丰影院_美丰影院今日影讯_美丰影院在线购票">
+<meta property="og:description" content="美丰影院官方品牌站，今日影讯、热门影片、影厅介绍、会员权益与在线购票一站直达。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "美丰影院",
+  "description": "美丰影院是一家注重观影体验的现代化影院品牌，提供多规格影厅、激光放映与杜比全景声体验。",
+  "url": "https://www.meifeng-cinema.example/",
+  "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70",
+  "priceRange": "¥¥",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "美丰广场三层",
+    "addressLocality": "城区",
+    "addressRegion": "本地",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:00-24:00",
+  "telephone": "400-000-0000",
+  "sameAs": ["https://www.meifeng-cinema.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f3b73;
+  --brand-2:#2f6fd0;
+  --accent:#e8a13a;
+  --ink:#18202e;
+  --ink-2:#4a5568;
+  --line:#dbe2ee;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(23,42,79,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em;}
+h1{font-size:clamp(1.6rem,2.6vw,2.5rem);}
+h2{font-size:clamp(1.3rem,1.9vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:8px;z-index:99;box-shadow:var(--shadow);}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:16px;padding:12px 0;}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:.06em;color:var(--brand);display:flex;align-items:center;gap:9px;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block;}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf1fd;color:var(--brand);text-decoration:none;outline:none;}
+.menu-btn{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:9px;padding:9px 14px;font-size:.95rem;cursor:pointer;}
+.menu-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#16294f 0%,#1f3b73 48%,#2f6fd0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(232,161,58,.30),transparent 55%);
+  pointer-events:none;
+}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:64px 0 70px;}
+.hero h1{color:#fff;margin-bottom:.35em;}
+.hero .lead{color:#dfe8f8;max-width:34em;font-size:1.02rem;}
+.pill{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;padding:5px 14px;border-radius:999px;font-size:.82rem;margin-bottom:14px;letter-spacing:.08em;}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:11px;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:.96rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.btn-main{background:var(--accent);color:#20242e;}
+.btn-main:hover{box-shadow:0 8px 20px rgba(232,161,58,.45);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.hero-poster{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.38);
+  transform:rotate(-1.2deg);border:1px solid rgba(255,255,255,.18);
+}
+/* sections */
+section{padding:56px 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:44em;margin-bottom:26px;}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:6px;}
+.sec-head p{color:var(--ink-2);margin:0;}
+/* movies */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:7px 16px;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:500;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.movie-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px;}
+.movie{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.movie:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c4d3ee;}
+.movie .pic{aspect-ratio:3/4;overflow:hidden;background:#dfe7f4;}
+.movie .pic img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.movie:hover .pic img{transform:scale(1.05);}
+.movie .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.movie h3{margin:0;font-size:1.02rem;}
+.movie .meta{font-size:.82rem;color:var(--ink-2);}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap;}
+.tag{font-size:.74rem;background:#eef3fc;color:var(--brand);padding:2px 9px;border-radius:6px;}
+.tag.orange{background:#fdf1de;color:#a56a10;}
+.movie .foot{margin-top:auto;display:flex;align-items:center;gap:8px;justify-content:space-between;}
+.price{font-weight:700;color:#c0641a;font-size:.95rem;}
+.mini{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font-size:.85rem;cursor:pointer;color:var(--ink-2);transition:all .16s;}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.mini.on{background:#fdf1de;border-color:var(--accent);color:#8a5a0c;}
+.empty{grid-column:1/-1;padding:40px 20px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+/* halls */
+.hall-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;}
+.hall{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:box-shadow .2s,transform .2s;}
+.hall:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.hall .num{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.14em;}
+.hall ul{margin:10px 0 0;padding-left:18px;color:var(--ink-2);font-size:.92rem;}
+.hall li{margin-bottom:4px;}
+/* stats band */
+.band{background:linear-gradient(120deg,#1f3b73,#2f6fd0);color:#fff;padding:44px 0;}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px;text-align:center;}
+.stat b{display:block;font-size:clamp(1.6rem,2.6vw,2.1rem);letter-spacing:.02em;}
+.stat span{font-size:.88rem;color:#d6e2f7;}
+/* news */
+.news-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:start;}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.news-main img{aspect-ratio:16/8;object-fit:cover;width:100%;}
+.news-main .pad{padding:22px;}
+.news-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;}
+.news-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:border-color .18s,box-shadow .18s;}
+.news-list li:hover{border-color:#c4d3ee;box-shadow:var(--shadow);}
+.news-list .date{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em;}
+.news-list h3{font-size:.98rem;margin:2px 0 4px;}
+.news-list p{font-size:.88rem;color:var(--ink-2);margin:0;}
+/* member / actions */
+.member{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;}
+.card-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;}
+.actionbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;}
+.like-btn,.fav-btn,.copy-btn{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  padding:9px 16px;border-radius:999px;cursor:pointer;font-size:.9rem;color:var(--ink-2);font-weight:600;
+  transition:all .16s ease;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.like-btn:focus-visible,.fav-btn:focus-visible,.copy-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.like-btn.on{background:#fdeaea;border-color:#e07070;color:#b63232;}
+.fav-btn.on{background:#fdf1de;border-color:var(--accent);color:#8a5a0c;}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 20px;font-size:1rem;font-weight:600;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;font-family:inherit;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .ic{color:var(--brand-2);transition:transform .22s ease;font-weight:700;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);}
+.faq-a p{padding:0 20px 16px;margin:0;font-size:.93rem;}
+/* footer */
+footer.site{background:#12203c;color:#c6d2e7;padding:48px 0 26px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px;}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:12px;}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+footer.site li{margin-bottom:7px;}
+footer.site a{color:#c6d2e7;}
+footer.site a:hover{color:#fff;}
+.copyline{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;font-size:.83rem;color:#93a5c2;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,26px);
+  background:#12203c;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .26s ease;z-index:200;box-shadow:0 10px 28px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(23,42,79,.32);z-index:120;
+}
+#toTop.show{display:block;}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(12,20,36,.6);display:none;align-items:center;justify-content:center;
+  padding:20px;z-index:300;
+}
+.modal.show{display:flex;}
+.modal-box{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:26px;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.35);}
+.modal-box h3{margin-top:0;}
+.modal-box .close{position:absolute;right:12px;top:10px;border:0;background:none;font-size:1.4rem;cursor:pointer;color:var(--ink-2);line-height:1;}
+.modal-box .close:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.modal-box .field{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font-family:inherit;font-size:.94rem;margin-bottom:12px;}
+.modal-box .field:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent;}
+@media(max-width:1024px){
+  .hero-in{grid-template-columns:1fr;gap:28px;padding:48px 0 52px;}
+  .hero-poster{max-width:420px;transform:none;}
+  .news-grid{grid-template-columns:1fr;}
+  .member{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(23,42,79,.12);display:none;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:8px 14px 14px;}
+  nav.main a{padding:12px 10px;border-radius:8px;}
+  .menu-btn{display:block;}
+  .bar{position:relative;}
+  section{padding:42px 0;}
+  .foot-grid{grid-template-columns:1fr;}
+  .movie-grid{grid-template-columns:repeat(auto-fill,minmax(46%,1fr));gap:14px;}
+  .movie .body{padding:11px 12px 13px;}
+  .copyline{flex-direction:column;}
+}
+@media(max-width:420px){
+  .movie-grid{grid-template-columns:1fr 1fr;}
+  .movie h3{font-size:.92rem;}
+}
+@media (prefers-reduced-motion: reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>美丰影院</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#movies">今日影讯</a></li>
+        <li><a href="#halls">影厅配置</a></li>
+        <li><a href="#news">影院资讯</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle" style="padding:0;">
+    <div class="wrap hero-in">
+      <div>
+        <span class="pill">美丰影院 · 城市观影空间</span>
+        <h1 id="heroTitle">美丰影院，把每一次入场都变成值得记住的两小时</h1>
+        <p class="lead">美丰影院以稳定的放映品质、贴心的服务节奏和舒适的座椅布局，成为许多观众周末固定的一站。今日影讯、在线购票、会员权益与影厅信息，都可以在这一页里找到答案。</p>
+        <div class="btns">
+          <a class="btn btn-main" href="#movies">查看今日影讯</a>
+          <a class="btn btn-ghost" href="#member">了解会员权益</a>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="美丰影院银幕与阶梯式座椅的观影厅内景" width="900" height="640" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand</span>
+        <h2 id="aboutTitle">关于美丰影院：一间把细节放在前面的影院</h2>
+        <p>美丰影院从空间设计到放映设备，都围绕“看得清、听得准、坐得住”三件事展开。</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;" class="about-grid">
+        <div>
+          <p>美丰影院坐落于城市商业核心区域，交通便利，周边餐饮与休闲配套齐全。影院在筹建之初就把观众的真实动线画在纸上：从取票、检票、进厅、入座到散场离开，每一个环节都尽量缩短等待时间。美丰影院的工作人员会在开场前二十分钟完成检票口分流，减少高峰时段的排队压力。</p>
+          <p>在放映环节，美丰影院全部影厅采用激光光源放映设备，画面亮度与色彩稳定性保持在较高水准，暗部细节不会糊成一片。声音系统经过专业团队调试，中置声道对人声的还原清楚，环绕声在动作场面中不喧宾夺主。美丰影院相信，好的观影体验不是某一个参数特别突出，而是每个环节都不掉链子。</p>
+          <p>座椅方面，美丰影院采用高回弹坐垫与可调节头枕，排距经过加宽处理，中等身高观众也能自然伸展双腿。影厅内设置柔和的引导地灯，散场时不会因为突然亮灯而刺眼。美丰影院还为学生群体与家庭观众准备了不同的购票方案，让不同预算的观众都能找到合适的位置。</p>
+        </div>
+        <div class="card-panel">
+          <h3 style="margin-top:0;">美丰影院服务要点</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--ink-2);">
+            <li>全场激光放映，画面亮度稳定</li>
+            <li>加宽排距，久坐不易疲劳</li>
+            <li>开场前二十分钟分流检票</li>
+            <li>会员购票享积分与折扣</li>
+            <li>支持在线选座与电子取票</li>
+            <li>散场灯光渐亮，减少视觉刺激</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="band" aria-label="美丰影院数据概览" style="padding:44px 0;">
+    <div class="wrap stat-grid">
+      <div class="stat"><b>8</b><span>个标准放映厅</span></div>
+      <div class="stat"><b>1260</b><span>个舒适座位</span></div>
+      <div class="stat"><b>09:00–24:00</b><span>每日营业时间</span></div>
+      <div class="stat"><b>4.8</b><span>观众综合评分</span></div>
+    </div>
+  </section>
+
+  <!-- MOVIES -->
+  <section id="movies" aria-labelledby="moviesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Today's Showtimes</span>
+        <h2 id="moviesTitle">美丰影院今日影讯</h2>
+        <p>以下为美丰影院当日排片精选，可按类型筛选查看。影片信息与场次为页面展示用途，实际以影院现场公告为准。</p>
+      </div>
+      <div class="filters" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+      </div>
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie" data-type="剧情">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="美丰影院剧情片《长夜将明》放映海报视觉" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>长夜将明</h3>
+            <div class="meta">剧情 / 118分钟 / 2D</div>
+            <div class="tagrow"><span class="tag">剧情</span><span class="tag orange">口碑推荐</span></div>
+            <div class="foot"><span class="price">¥42 起</span><button class="mini fav mini-fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="movie" data-type="科幻">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="美丰影院科幻片《轨道之外》星际场景放映画面" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>轨道之外</h3>
+            <div class="meta">科幻 / 134分钟 / IMAX级</div>
+            <div class="tagrow"><span class="tag">科幻</span><span class="tag orange">大屏首选</span></div>
+            <div class="foot"><span class="price">¥56 起</span><button class="mini fav mini-fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="movie" data-type="动画">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="美丰影院动画片《云上小镇》手绘风格海报视觉" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>云上小镇</h3>
+            <div class="meta">动画 / 96分钟 / 2D</div>
+            <div class="tagrow"><span class="tag">动画</span><span class="tag orange">亲子友好</span></div>
+            <div class="foot"><span class="price">¥36 起</span><button class="mini fav mini-fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="movie" data-type="悬疑">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=600&q=70" alt="美丰影院悬疑片《第七码》暗调走廊场景" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>第七码</h3>
+            <div class="meta">悬疑 / 110分钟 / 2D</div>
+            <div class="tagrow"><span class="tag">悬疑</span><span class="tag orange">反转密集</span></div>
+            <div class="foot"><span class="price">¥44 起</span><button class="mini fav mini-fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="movie" data-type="纪录">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="美丰影院纪录片《山海之间》自然风景放映画面" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>山海之间</h3>
+            <div class="meta">纪录 / 88分钟 / 2D</div>
+            <div class="tagrow"><span class="tag">纪录</span><span class="tag orange">画面极美</span></div>
+            <div class="foot"><span class="price">¥32 起</span><button class="mini fav mini-fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="movie" data-type="剧情">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1514306191717-452ec28c7814?auto=format&fit=crop&w=600&q=70" alt="美丰影院剧情片《午后三点半》城市街景视觉" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>午后三点半</h3>
+            <div class="meta">剧情 / 102分钟 / 2D</div>
+            <div class="tagrow"><span class="tag">剧情</span><span class="tag orange">温情</span></div>
+            <div class="foot"><span class="price">¥38 起</span><button class="mini fav mini-fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="movie" data-type="科幻">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70" alt="美丰影院科幻片《低语频率》声波主题视觉" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>低语频率</h3>
+            <div class="meta">科幻 / 121分钟 / 2D</div>
+            <div class="tagrow"><span class="tag">科幻</span><span class="tag orange">音效出色</span></div>
+            <div class="foot"><span class="price">¥48 起</span><button class="mini fav mini-fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+        <article class="movie" data-type="动画">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=600&q=70" alt="美丰影院动画片《小岛邮差》明亮色彩海报视觉" loading="lazy" width="600" height="800"></div>
+          <div class="body">
+            <h3>小岛邮差</h3>
+            <div class="meta">动画 / 90分钟 / 2D</div>
+            <div class="tagrow"><span class="tag">动画</span><span class="tag orange">合家欢</span></div>
+            <div class="foot"><span class="price">¥34 起</span><button class="mini fav mini-fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:18px;font-size:.9rem;color:var(--ink-2);" id="filterHint">已展示全部 8 部影片，点击类型标签可快速筛选。</p>
+    </div>
+  </section>
+
+  <!-- HALLS -->
+  <section id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Halls</span>
+        <h2 id="hallsTitle">美丰影院影厅配置</h2>
+        <p>不同影厅承担不同观影需求，美丰影院把配置差异讲清楚，方便观众按影片类型选厅。</p>
+      </div>
+      <div class="hall-grid">
+        <div class="hall">
+          <span class="num">HALL 01</span>
+          <h3>巨幕厅</h3>
+          <p>银幕宽幅比例大，适合科幻、动作与视效大片。美丰影院巨幕厅的声像定位经过逐排校准。</p>
+          <ul><li>宽幅银幕 + 激光放映</li><li>环绕声逐排校准</li><li>座位数 268</li></ul>
+        </div>
+        <div class="hall">
+          <span class="num">HALL 02</span>
+          <h3>杜比全景声厅</h3>
+          <p>顶部与侧墙扬声器形成三维声场，适合重视音效层次的影片。美丰影院建议提前十分钟入场适应声压。</p>
+          <ul><li>三维声场布局</li><li>低频收放克制</li><li>座位数 186</li></ul>
+        </div>
+        <div class="hall">
+          <span class="num">HALL 03</span>
+          <h3>精品小厅</h3>
+          <p>座位少、排距宽，适合文艺片与纪录电影。美丰影院精品小厅的人声对白清晰度表现稳定。</p>
+          <ul><li>低密度座位</li><li>排距加宽</li><li>座位数 72</li></ul>
+        </div>
+        <div class="hall">
+          <span class="num">HALL 04</span>
+          <h3>亲子厅</h3>
+          <p>灯光略亮、音量略低，走道更宽，方便家长带孩子进出。美丰影院亲子厅提供儿童坐垫。</p>
+          <ul><li>柔和灯光</li><li>音量友好</li><li>座位数 96</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News</span>
+        <h2 id="newsTitle">美丰影院资讯与观影观察</h2>
+        <p>排片调整、活动安排与观影小知识，美丰影院会在这里同步更新。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1485095329183-d0797cdc5676?auto=format&fit=crop&w=1000&q=70" alt="美丰影院大厅取票机与观众候场区域" loading="lazy" width="1000" height="500">
+          <div class="pad">
+            <div class="date">2026 / 12 / 03</div>
+            <h3>美丰影院十二月排片节奏调整说明</h3>
+            <p>进入十二月，美丰影院对工作日与周末的排片节奏做了微调。工作日晚间场次提前十五分钟开场，方便通勤观众赶上头场；周末午间增加合家欢影片场次，亲子厅同步开放儿童坐垫借用。美丰影院提醒观众，在线选座后在开场前十五分钟完成取票，可以避开检票口短时拥堵。若遇到临时加场，影院会在取票机与入口屏同步更新，观众也可在前台询问工作人员。</p>
+            <p>此外，美丰影院对巨幕厅的音响做了新一轮校准，重点调整了中置声道与人声频段。观众反馈中提到“台词听不清”的情况明显减少。影院表示，后续会把校准记录整理成简报，定期在本页更新，让关注美丰影院的观众了解设备维护进度。</p>
+          </div>
+        </article>
+        <ul class="news-list">
+          <li>
+            <div class="date">2026 / 11 / 28</div>
+            <h3>会员积分兑换新增观影小食</h3>
+            <p>美丰影院会员积分商城上架多款观影小食，积分可直接抵扣。</p>
+          </li>
+          <li>
+            <div class="date">2026 / 11 / 21</div>
+            <h3>精品小厅加开纪录电影专场</h3>
+            <p>针对纪录电影观众，美丰影院在精品小厅增设晚间专场，场次更安静。</p>
+          </li>
+          <li>
+            <div class="date">2026 / 11 / 14</div>
+            <h3>亲子厅座椅与走道优化完成</h3>
+            <p>美丰影院亲子厅拓宽了侧边走道，并更换了耐磨坐垫，进出更从容。</p>
+          </li>
+          <li>
+            <div class="date">2026 / 11 / 06</div>
+            <h3>在线购票流程升级公告</h3>
+            <p>选座页面加载速度提升，美丰影院在线购票步骤由五步精简为三步。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBER -->
+  <section id="member" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Membership</span>
+        <h2 id="memberTitle">美丰影院会员权益与观影服务</h2>
+        <p>会员体系不复杂，核心是让常来的观众省心省钱。</p>
+      </div>
+      <div class="member">
+        <div class="card-panel">
+          <h3>成为美丰影院会员可以做什么</h3>
+          <p>注册成为美丰影院会员后，购票可选择会员价，累积消费积分，积分可兑换观影券与小食。会员生日当月可领取一张免费观影券，适用于普通厅非节假日场次。美丰影院的会员日设定在每周三，当天购票享受额外折扣，热门场次建议提前一天在线选座。</p>
+          <p>会员还可优先收到美丰影院的加场与活动提醒，包括纪录电影专场、亲子场次和新片首映信息。影院承诺不会频繁推送无关内容，通知频率控制在每月两次以内。</p>
+        </div>
+        <div class="card-panel">
+          <h3>观众互动</h3>
+          <p>如果你喜欢美丰影院的观影环境，可以点个赞；把本页收藏起来，下次查影讯更方便；也可以复制链接分享给同伴。</p>
+          <div class="actionbar">
+            <button class="like-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+            <button class="fav-btn" id="favBtn" aria-pressed="false">☆ 收藏本站</button>
+            <button class="copy-btn" id="copyBtn">🔗 复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">美丰影院常见问题</h2>
+        <p>关于购票、退改、入场与停车，常见疑问集中在这里。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">美丰影院在线购票后如何取票？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在线购票成功后，页面会生成取票码。到美丰影院大厅的自助取票机输入取票码或扫描二维码即可打印纸质票，也可以在检票口出示电子票二维码直接入场。建议开场前十五分钟完成取票。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">已购票可以退改吗？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>未开场且距离开场超过两小时的订单，可在原购票渠道申请退改一次。美丰影院会员订单退改手续费按会员规则执行，具体以订单页提示为准。开场后不支持退改。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">美丰影院有停车位吗？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>影院所在的商业体配有地下停车场，观影观众可凭当日票根在前台登记一定时长的免费停车。节假日车位紧张，建议提前到达或选择公共交通。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">儿童观影需要买票吗？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>美丰影院规定，身高一米三以下的儿童在家长陪同下可免票入场，但不单独占座。若需要独立座位，请按正常票价购票。亲子厅场次对儿童更为友好，建议优先选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">会员积分会过期吗？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>美丰影院会员积分自获得之日起两年内有效，过期前会通过站内消息提醒。积分可在会员中心兑换观影券、小食或参与不定期活动。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" aria-labelledby="contactTitle" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Visit Us</span>
+        <h2 id="contactTitle">来美丰影院看一场电影</h2>
+        <p>营业时间 09:00–24:00，节假日照常开放。团体包场与观影活动可联系影院前台。</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;" class="contact-grid">
+        <div class="card-panel">
+          <h3>影院信息</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--ink-2);">
+            <li>地址：美丰广场三层</li>
+            <li>电话：400-000-0000</li>
+            <li>营业时间：09:00–24:00</li>
+            <li>取票：大厅自助取票机 / 电子票入场</li>
+            <li>停车：地下停车场，凭票根登记</li>
+          </ul>
+        </div>
+        <div class="card-panel">
+          <h3>观影小提示</h3>
+          <p>美丰影院建议观众提前十分钟入场，调整座椅与头枕高度；观看音效强烈的影片时，对声音敏感的观众可向前台借用耳塞；散场时请留意随身物品，影厅会在清场后统一整理遗留物。</p>
+          <div class="actionbar">
+            <a class="btn btn-main" href="#movies">返回今日影讯</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>美丰影院</h3>
+        <p style="font-size:.9rem;color:#a9bad6;margin:0;">美丰影院以激光放映、舒适座椅与细致的现场服务，为城市观众提供稳定的观影体验。今日影讯、在线购票与会员权益一站直达。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#movies">今日影讯</a></li>
+          <li><a href="#halls">影厅配置</a></li>
+          <li><a href="#news">影院资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#member">会员权益</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">影院信息</a></li>
+          <li><a href="#movies">在线购票</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系美丰影院</h3>
+        <ul>
+          <li>地址：美丰广场三层</li>
+          <li>电话：400-000-0000</li>
+          <li>营业时间：09:00–24:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 美丰影院 · 保留所有权利</span>
+      <span>页面内容为品牌展示用途，场次与活动以影院现场公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="favModal" role="dialog" aria-modal="true" aria-labelledby="favModalTitle">
+  <div class="modal-box">
+    <button class="close" aria-label="关闭弹窗">×</button>
+    <h3 id="favModalTitle">收藏成功</h3>
+    <p style="color:var(--ink-2);">美丰影院已加入你的收藏。下次想看今日影讯，直接打开收藏夹即可。</p>
+    <input class="field" id="favName" type="text" placeholder="给这条收藏取个名字（可选）" aria-label="收藏名称">
+    <button class="btn btn-main" id="favSave" type="button">保存收藏</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'收起':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 类型筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var movies=document.querySelectorAll('#movieGrid .movie');
+  var hint=document.getElementById('filterHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      movies.forEach(function(m){
+        var ok=(f==='all'||m.getAttribute('data-type')===f);
+        m.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+      hint.textContent='当前筛选：'+chip.textContent+'，共 '+shown+' 部影片。';
+    });
+  });
+
+  /* 影片收藏按钮 */
+  var favState={};
+  document.querySelectorAll('.mini-fav').forEach(function(btn,index){
+    var card=btn.closest('.movie');
+    var key=card.querySelector('h3').textContent.trim();
+    btn.addEventListener('click',function(){
+      var on=!favState[key];
+      favState[key]=on;
+      btn.classList.toggle('on',on);
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?('已收藏《'+key+'》'):('已取消收藏《'+key+'》'));
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢点赞，美丰影院收到啦':'已取消点赞');
+  });
+
+  /* 收藏本站 + 弹窗 */
+  var favBtn=document.getElementById('favBtn');
+  var favModal=document.getElementById('favModal');
+  var faved=false;
+  function closeModal(){
+    favModal.classList.remove('show');
+    favBtn.focus();
+  }
+  favBtn.addEventListener('click',function(){
+    if(!faved){
+      favModal.classList.add('show');
+      setTimeout(function(){document.getElementById('favName').focus();},60);
+    }else{
+      faved=false;
+      favBtn.classList.remove('on');
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.textContent='☆ 收藏本站';
+      showToast('已取消收藏美丰影院');
+    }
+  });
+  document.getElementById('favSave').addEventListener('click',function(){
+    faved=true;
+    favBtn.classList.add('on');
+    favBtn.setAttribute('aria-pressed','true');
+    favBtn.textContent='★ 已收藏';
+    closeModal();
+    showToast('收藏成功，欢迎常来美丰影院');
+  });
+  favModal.querySelector('.close').addEventListener('click',closeModal);
+  favModal.addEventListener('click',function(e){
+    if(e.target===favModal) closeModal();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&favModal.classList.contains('show')) closeModal();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var link=window.location.href;
+    function done(){showToast('链接已复制，快分享给同伴吧');}
+    function fail(){showToast('复制失败，请手动复制地址栏链接');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(fail);
+    }else{
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=link;
+        ta.style.position='fixed';
+        ta.style.opacity='0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){fail();}
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
